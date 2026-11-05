@@ -1,10 +1,11 @@
 ---
-title: "GPT Image 2.6 两款模型实测"
+title: "GPT Image 2.6 实测：Flare 比 Sunburst 快 4 倍，5 档画质怎么选？"
 date: 2026-11-05T11:00:00+08:00
 lastmod: 2026-11-05T11:00:00+08:00
-description: "用 Lucoo 官方 Key 实测 openai/gpt-image-2.6-sunburst 和 openai/gpt-image-2.6-flare，在 1024×1280 与 3840×2160 上测试 low 到 max。"
+description: "实测 OpenAI gpt-image-2.6-sunburst 与 gpt-image-2.6-flare：20 张图、low 到 max 五档、1024×1280 与 4K 两种尺寸，对比生成速度、画质细节和官方计费，附 API 模型名与选择建议。"
+keywords: ["GPT Image 2.6", "gpt-image-2.6-sunburst", "gpt-image-2.6-flare", "GPT Image 2.6 评测", "GPT Image 2.6 价格", "gpt-image-2.6 API", "OpenAI 生图模型", "AI 生图 画质对比", "中转站 生图 API"]
 slug: "gpt-image-2-6-review"
-tags: ["生图", "GPT Image", "中转站", "OpenAI"]
+tags: ["GPT Image 2.6", "gpt-image-2.6-sunburst", "gpt-image-2.6-flare", "生图", "GPT Image", "OpenAI", "AI 生图评测", "中转站"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true
