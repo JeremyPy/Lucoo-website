@@ -1,10 +1,11 @@
 ---
-title: "FlowPilot 项目地址与部署准备：CPA / Sub2API 怎么选"
+title: "FlowPilot 部署准备：CPA 和 Sub2API 怎么选？项目地址与环境要求"
 date: 2026-05-20T10:00:32+08:00
 lastmod: 2026-05-20T10:00:32+08:00
-description: "整理 CPA 和 Sub2API 的项目地址、部署前提和常见坑，适合准备自建自动化链路前先核对环境。"
+description: "准备自建 FlowPilot 自动化链路前先核对：CPA 与 Sub2API 的项目地址、拉取方式、部署方式选择和 cpa 的环境要求，附为什么要先分清两者、认证成功却没生成认证文件等常见坑与排查顺序。"
+keywords: ["FlowPilot", "FlowPilot 部署", "CPA", "Sub2API", "Sub2API 部署", "自动化部署"]
 slug: "flowpilot-cpa-sub2api-deployment"
-tags: ["FlowPilot", "ChatGPT", "部署", "自动化"]
+tags: ["FlowPilot", "ChatGPT", "部署", "自动化", "CPA", "Sub2API"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

@@ -1,10 +1,11 @@
 ---
-title: "Codex CLI 接入 Lucoo 中转站客户版教程"
+title: "Codex CLI 配置中转 API 教程：config.toml + auth.json，Win/Mac/Linux 通用"
 date: 2026-06-24T10:00:00+08:00
 lastmod: 2026-07-07T10:00:00+08:00
-description: "按客户实际使用场景重写的 Codex CLI 配置教程：兑换码、API Key、config.toml、auth.json、Windows/macOS/Linux/WSL 常见问题一次讲清楚。"
+description: "Codex CLI 接入 Lucoo 中转站客户版：兑换码换余额并创建 API Key，在 macOS / Linux / Windows 安装 Codex CLI，写入 config.toml 与 auth.json 后启动测试。附 401、404、No available accounts、codex 不是内部命令等报错处理。"
+keywords: ["Codex CLI", "Codex CLI 配置", "Codex CLI 中转", "Codex config.toml", "Codex auth.json", "Codex 401", "WSL"]
 slug: "codex-cli-lucoo-relay"
-tags: ["Codex", "OpenAI", "CLI", "中转站", "Lucoo"]
+tags: ["Codex", "OpenAI", "CLI", "中转站", "Lucoo", "Codex CLI", "API 中转"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

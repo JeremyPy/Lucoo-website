@@ -1,10 +1,11 @@
 ---
-title: "OpenCode 接入 Lucoo 中转站客户版教程"
+title: "OpenCode 配置中转 API 教程：provider、baseURL 与 API Key 三种填法"
 date: 2026-06-24T10:03:00+08:00
 lastmod: 2026-07-07T10:03:00+08:00
-description: "OpenCode 使用 Lucoo OpenAI 兼容接口的客户版教程：配置 provider、baseURL、auth、模型名和常见报错排查。"
+description: "OpenCode 接入 Lucoo OpenAI 兼容接口：在 opencode.json 中配置 provider 与 baseURL，用登录命令、环境变量或认证文件三种方式填写 sk- API Key，启动测试。附 provider 不存在、401、404、模型不可用等报错处理。"
+keywords: ["OpenCode", "OpenCode 配置", "OpenCode API Key", "opencode.json", "OpenCode provider", "OpenAI 兼容 API"]
 slug: "opencode-lucoo-relay"
-tags: ["OpenCode", "AI", "CLI", "中转站", "Lucoo"]
+tags: ["OpenCode", "AI", "CLI", "中转站", "Lucoo", "API 中转", "OpenAI"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

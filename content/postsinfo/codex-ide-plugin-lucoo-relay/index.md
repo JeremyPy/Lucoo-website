@@ -1,10 +1,11 @@
 ---
-title: "VS Code / Cursor / Trae Codex 插件接入 Lucoo 客户版教程"
+title: "VS Code / Cursor / Trae 用 Codex 插件接中转 API：一套配置三端通用"
 date: 2026-06-24T10:01:00+08:00
 lastmod: 2026-07-07T10:01:00+08:00
-description: "把 VS Code、Cursor、Trae 里的 Codex 插件改成 Lucoo 中转站：安装插件、写入 config.toml、写入 auth.json、排查 401。"
+description: "VS Code、Cursor、Trae 里的 Codex 插件读取同一份 ~/.codex 配置：安装插件、退出旧登录、写入 auth.json 和 config.toml 后重启测试，即可接入 Lucoo 中转站。注意填 sk- 开头 API Key 而非兑换码，附 401、找不到目录、没有 gpt-5.5 等问题。"
+keywords: ["Codex 插件", "VS Code Codex", "Cursor Codex", "Trae Codex", "Codex 插件 API Key", "Codex config.toml", "gpt-5.5"]
 slug: "codex-ide-plugin-lucoo-relay"
-tags: ["Codex", "VS Code", "Cursor", "Trae", "中转站", "Lucoo"]
+tags: ["Codex", "VS Code", "Cursor", "Trae", "中转站", "Lucoo", "Codex 插件", "API 中转"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

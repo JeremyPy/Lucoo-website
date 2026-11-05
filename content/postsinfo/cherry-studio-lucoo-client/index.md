@@ -1,10 +1,11 @@
 ---
-title: "Cherry Studio 接入 Lucoo 中转站客户版教程"
+title: "Cherry Studio 接入 Lucoo API 教程：新手零命令行用 GPT 模型"
 date: 2026-06-24T10:04:00+08:00
 lastmod: 2026-06-24T10:04:00+08:00
-description: "从下载 Cherry Studio 到添加 Lucoo OpenAI 兼容服务商、获取模型列表和开始对话的完整步骤。"
+description: "不想折腾命令行？用 Cherry Studio 像聊天软件一样使用大模型：下载安装、在 Lucoo 后台创建 API Key、添加 OpenAI 兼容服务商、获取模型列表并开始对话，附 401、模型列表获取失败、手机端使用等常见问题。"
+keywords: ["Cherry Studio", "Cherry Studio API", "Cherry Studio 中转", "Cherry Studio 配置", "OpenAI 兼容 API", "Lucoo"]
 slug: "cherry-studio-lucoo-client"
-tags: ["Cherry Studio", "AI", "中转站", "OpenAI"]
+tags: ["Cherry Studio", "AI", "中转站", "OpenAI", "Lucoo", "API 中转", "教程"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

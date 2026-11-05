@@ -1,10 +1,11 @@
 ---
-title: "ChatGPT Plus 渠道 3 操作手册"
+title: "ChatGPT Plus 渠道 3 使用手册：下单、登录与邮箱验证码 10 步搞定"
 date: 2026-05-03
 lastmod: 2026-05-03
-description: "ChatGPT Plus 渠道 3 账号购买、登录、邮箱验证码获取和常见问题处理步骤。"
+description: "ChatGPT Plus 渠道 3 账号从下单到登录的 10 步图文流程：查看卡密、网页登录 ChatGPT、用邮件取件助手获取并填写验证码、确认账号状态，另附验证码不对、Codex 需要验证码时的处理办法。"
+keywords: ["ChatGPT Plus 账号", "ChatGPT Plus 登录", "ChatGPT 验证码", "邮件取件助手", "Codex 验证码"]
 slug: "chatgpt-plus-channel-3-manual"
-tags: ["ChatGPT", "AI"]
+tags: ["ChatGPT", "AI", "ChatGPT Plus", "验证码", "操作手册"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

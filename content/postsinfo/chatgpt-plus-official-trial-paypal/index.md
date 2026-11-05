@@ -1,10 +1,11 @@
 ---
-title: "ChatGPT Plus 0 元试用教程：PayPal 短链与 GoPay 方案"
+title: "ChatGPT Plus 0 元试用教程：PayPal 支付短链与 GoPay 两种方案"
 date: 2026-05-20T10:00:32+08:00
 lastmod: 2026-05-20T10:00:32+08:00
-description: "从试用资格、支付短链、PayPal 账单地址到取消订阅完整梳理，适合想自己尝试 Plus 试用的用户。"
+description: "ChatGPT Plus 官方 0 元试用实操：方案一用脚本生成支付短链走 PayPal 订阅，14 步讲清账单国家、地址填写与登录；方案二用 WhatsApp + GoPay 订阅。附脚本报错、404、看不到 PayPal 选项等问题处理，以及成功后如何取消订阅。"
+keywords: ["ChatGPT Plus 免费试用", "ChatGPT Plus 0元", "ChatGPT Plus PayPal", "ChatGPT Plus GoPay", "Plus 支付短链", "取消订阅"]
 slug: "chatgpt-plus-free-trial-paypal-gopay"
-tags: ["ChatGPT Plus", "PayPal", "GoPay", "教程"]
+tags: ["ChatGPT Plus", "PayPal", "GoPay", "教程", "ChatGPT", "免费试用", "Plus 试用"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

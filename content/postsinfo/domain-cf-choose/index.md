@@ -1,10 +1,11 @@
 ---
-title: "域名选择的终极指南：Cloudflare"
+title: "域名注册选 Cloudflare 的 3 个理由：成本价续费、Tunnel 集成与免费防护"
 date: 2026-01-30
 lastmod: 2026-01-30
-description: "为什么 Cloudflare 是家庭网络公网访问的最佳基石"
+description: "家庭用户把 NAS、Emby 发布到公网，域名注册商怎么选？对比 Namesilo、Godaddy 后，从零利润成本价续费与价格稳定、Cloudflare Tunnel 生态集成、免费安全防护与全球 CDN 三方面，说明为什么推荐 Cloudflare。"
+keywords: ["域名注册", "域名选择", "Cloudflare 域名", "Cloudflare Registrar", "域名续费", "Cloudflare Tunnel"]
 slug: "domain-cf-choose"
-tags: ["域名", "VPS"]
+tags: ["域名", "VPS", "Cloudflare", "域名注册"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

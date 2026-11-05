@@ -1,10 +1,11 @@
 ---
-title: "Codex App 桌面客户端接入 Lucoo 客户版教程"
+title: "Codex App 桌面版配置 API Key：写入 auth.json + config.toml，告别 401"
 date: 2026-06-24T10:02:00+08:00
 lastmod: 2026-07-07T10:02:00+08:00
-description: "Codex App 桌面客户端使用 Lucoo 中转站的客户版配置教程：退出旧登录、写入 .codex 配置、配置 API Key、排查 401。"
+description: "Codex App 桌面客户端接入 Lucoo 中转站：先退出旧的 ChatGPT 登录，创建 .codex 目录，写入 auth.json 和 config.toml，重新打开测试。附仍然报 401、App 显示旧账号、找不到配置目录的解决方法。"
+keywords: ["Codex App", "Codex 桌面版", "Codex App API Key", "Codex config.toml", "Codex auth.json", "Codex 401"]
 slug: "codex-app-lucoo-relay"
-tags: ["Codex App", "Codex", "桌面客户端", "中转站", "Lucoo"]
+tags: ["Codex App", "Codex", "桌面客户端", "中转站", "Lucoo", "API 中转", "config.toml"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

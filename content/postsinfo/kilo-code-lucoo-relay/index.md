@@ -1,10 +1,11 @@
 ---
-title: "IDEA / JetBrains Kilo Code 接入 Lucoo 中转站"
+title: "IDEA / JetBrains 安装 Kilo Code 并接入中转 API 教程"
 date: 2026-06-24T10:05:00+08:00
 lastmod: 2026-06-24T10:05:00+08:00
-description: "在 IntelliJ IDEA、WebStorm、PyCharm 等 JetBrains IDE 中安装 Kilo Code，并配置 Lucoo OpenAI 兼容 API。"
+description: "在 IntelliJ IDEA、WebStorm、PyCharm、GoLand 等 JetBrains IDE 中安装 Kilo Code 插件，准备 Lucoo API Key 并添加 OpenAI 兼容服务商，完成测试；附找不到插件、API Key 无效、模型不可用、请求地址报错的处理。"
+keywords: ["Kilo Code", "Kilo Code JetBrains", "IDEA AI 插件", "JetBrains AI 编程", "OpenAI 兼容 API", "Lucoo"]
 slug: "kilo-code-lucoo-relay"
-tags: ["Kilo Code", "JetBrains", "IDEA", "中转站"]
+tags: ["Kilo Code", "JetBrains", "IDEA", "中转站", "PyCharm", "AI 编程", "Lucoo"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

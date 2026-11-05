@@ -1,10 +1,11 @@
 ---
-title: "Cherry Studio 对接 Lucoo 中转站教程"
+title: "Cherry Studio 对接 Lucoo 中转站：12 步创建令牌、添加模型与充值"
 date: 2026-05-07
 lastmod: 2026-05-07
-description: "从 Lucoo 中转站注册、创建令牌，到在 Cherry Studio 中添加模型并完成充值兑换的完整操作步骤。"
+description: "Cherry Studio 对接 Lucoo 中转站（NewAPI）完整图文教程：12 步完成注册、创建令牌、确认服务地址、获取模型列表并添加整个分组，选择模型开始使用，附额度购买与充值兑换说明和注意事项。"
+keywords: ["Cherry Studio", "Cherry Studio NewAPI", "NewAPI", "API 令牌", "中转站充值", "Lucoo"]
 slug: "cherrystudio-newapi"
-tags: ["Cherry Studio", "AI", "中转站"]
+tags: ["Cherry Studio", "AI", "中转站", "NewAPI", "Lucoo", "教程"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

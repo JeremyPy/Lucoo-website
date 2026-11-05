@@ -1,10 +1,11 @@
 ---
-title: "VanBlog - 一个简单的博客系统"
+title: "VanBlog Docker 部署教程：解决 ${PWD} 导致 docker compose 解析失败"
 date: 2026-01-30
 lastmod: 2026-01-30
-description: "一款简洁实用优雅的高性能个人博客系统。"
+description: "用 Docker Compose 部署 VanBlog 个人博客时遇到 “refers to undefined volume ${PWD}/data/mongo” 报错？本文分析 ${PWD} 变量的根源，给出改用相对路径 ./ 的修复写法，以及可直接使用的 VanBlog 部署配置和步骤总结。"
+keywords: ["VanBlog", "VanBlog 部署", "Docker Compose", "docker compose 解析失败", "undefined volume", "个人博客搭建"]
 slug: "VanBlog-test"
-tags: ["博客", "网站"]
+tags: ["博客", "网站", "VanBlog", "Docker", "Docker Compose"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

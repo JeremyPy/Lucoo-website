@@ -1,10 +1,11 @@
 ---
-title: "Codex 使用 Lucoo 中转 API 教程"
+title: "Codex 接入 API Key 教程：CC Switch 配置 Lucoo 中转，模型一键切换"
 date: 2026-05-08T01:20:00+08:00
 lastmod: 2026-05-08T01:20:00+08:00
-description: "通过 CC Switch 配置 Lucoo 中转站 API Key，让 Codex 使用自定义 OpenAI 兼容接口。"
+description: "不用 ChatGPT 账号也能用 Codex：在 Lucoo 中转站创建令牌，用 CC Switch 新增 OpenAI 供应商并参考 Codex 配置启用，再在 Codex 中选择 API Key 登录、确认模型已切换。附配置后不可用、是否必须用 CC Switch 等问题。"
+keywords: ["Codex API Key", "Codex 中转", "CC Switch", "Codex 配置", "Codex 自定义接口", "Lucoo"]
 slug: "codex-api-relay"
-tags: ["Codex", "OpenAI", "AI", "中转站"]
+tags: ["Codex", "OpenAI", "AI", "中转站", "CC Switch", "API 中转"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

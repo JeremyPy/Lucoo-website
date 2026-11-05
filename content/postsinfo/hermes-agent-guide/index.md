@@ -1,10 +1,11 @@
 ---
-title: "Hermes 如何自己日入百元？一个终端 AI Agent 的实战玩法"
+title: "Hermes Agent 教程：终端 AI Agent 安装配置 GPT-5.5，能接哪些变现小活"
 date: 2026-06-19T00:05:24+08:00
 lastmod: 2026-06-19T00:05:24+08:00
-description: "想让 AI 不只会聊天，而是真的帮你写文档、改代码、做资料整理？这篇从安装 Hermes Agent、配置 GPT-5.5，到用终端 Agent 处理实际任务，一步步讲清楚。"
+description: "Hermes Agent 是跑在终端里的 AI Agent，能帮你写文档、改代码、整理资料。本文从安装、选择 Full 配置和 OpenAI 兼容提供商、默认模型选 GPT-5.5、Docker 运行到简单实测，一步步讲清，并聊聊它适合接哪些可变现的小活。"
+keywords: ["Hermes Agent", "Hermes Agent 安装", "Hermes Agent 教程", "终端 AI Agent", "GPT-5.5", "AI 副业"]
 slug: "hermes-agent-lucoo-relay"
-tags: ["Hermes Agent", "AI Agent", "GPT-5.5", "Lucoo", "中转站", "Docker"]
+tags: ["Hermes Agent", "AI Agent", "GPT-5.5", "Lucoo", "中转站", "Docker", "终端 Agent", "教程"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

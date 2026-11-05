@@ -1,10 +1,11 @@
 ---
-title: "Cloudflare Temp Email 配置教程：邮箱生成、转发与随机子域"
+title: "Cloudflare Temp Email 配置教程：Temp API、随机子域与邮件接收"
 date: 2026-05-20T10:00:32+08:00
 lastmod: 2026-05-20T10:00:32+08:00
-description: "详解 Cloudflare Temp Email 在自动化流程里的 Temp API、Admin Auth、Custom Auth、随机子域和收件邮箱配置。"
+description: "Cloudflare Temp Email 临时邮箱在 FlowPilot 自动化流程中的配置详解：Temp API、Admin Auth、Custom Auth、Temp 域名、随机子域与邮件接收怎么填，附不能生成邮箱、随机子域不生效的排查和检查清单。"
+keywords: ["Cloudflare Temp Email", "Cloudflare 临时邮箱", "Temp API", "随机子域", "临时邮箱 自动化"]
 slug: "cloudflare-temp-email-flowpilot"
-tags: ["Cloudflare", "临时邮箱", "FlowPilot", "邮箱"]
+tags: ["Cloudflare", "临时邮箱", "FlowPilot", "邮箱", "Temp Email", "自动化"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

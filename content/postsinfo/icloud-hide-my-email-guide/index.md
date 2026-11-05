@@ -1,10 +1,11 @@
 ---
-title: "iCloud 隐私邮箱批量使用教程：隐藏邮件地址与插件读取"
+title: "iCloud 隐藏邮件地址批量使用教程：创建隐私邮箱并接入插件"
 date: 2026-05-20T10:00:32+08:00
 lastmod: 2026-05-20T10:00:32+08:00
-description: "说明 iCloud+ 隐藏邮件地址如何准备、转发、刷新到插件里，以及为什么要控制创建频率。"
+description: "iCloud+「隐藏邮件地址」批量使用教程：准备 Apple ID、开启 iCloud 邮件、手动创建一批隐私邮箱，再在 FlowPilot 插件里配置邮箱服务与邮箱生成，并说明为什么要控制创建频率、要不要勾选使用后删除。"
+keywords: ["iCloud 隐藏邮件地址", "iCloud 隐私邮箱", "Hide My Email", "iCloud+", "批量邮箱"]
 slug: "icloud-hide-my-email-flowpilot"
-tags: ["iCloud", "隐私邮箱", "FlowPilot", "ChatGPT"]
+tags: ["iCloud", "隐私邮箱", "FlowPilot", "ChatGPT", "Hide My Email", "iCloud+"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

@@ -1,10 +1,11 @@
 ---
-title: "Claude 搭配 Lucoo 中转站使用教程"
+title: "Claude Code 中转教程：CC Switch 接入 Lucoo API，桌面端直接用"
 date: 2026-05-30T17:38:00+08:00
 lastmod: 2026-05-30T17:38:00+08:00
-description: "从 Lucoo 中转站创建 API Key、选择 Claude 分组，到使用 CC Switch 让 Claude Code 桌面端走 Lucoo 中转站的完整步骤。"
+description: "让 Claude Code 桌面端走 Lucoo 中转站：创建 API Key 时选择 Claude 分组，用 CC Switch 添加并启用自定义供应商，再打开 Claude Code 发送测试消息。附请求地址怎么填、API Key 无效、仍走官方等问题排查。"
+keywords: ["Claude Code", "Claude Code 中转", "Claude API 中转", "CC Switch", "Claude Code 配置", "Claude 分组"]
 slug: "claude-relay"
-tags: ["Claude", "Claude Code", "CC Switch", "AI", "中转站"]
+tags: ["Claude", "Claude Code", "CC Switch", "AI", "中转站", "Claude 中转", "API 中转"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

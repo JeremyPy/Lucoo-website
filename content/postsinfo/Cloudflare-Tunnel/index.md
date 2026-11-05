@@ -1,10 +1,11 @@
 ---
-title: "突破运营商限制：零成本实现内网服务公网 HTTPS 访问"
+title: "Cloudflare Tunnel 内网穿透教程：无公网 IP 也能 HTTPS 访问 NAS / Emby"
 date: 2026-01-30
 lastmod: 2026-01-30
-description: "Cloudflare Tunnel"
+description: "无公网 IP、运营商封端口也能用：用 Cloudflare Tunnel 零成本把 NAS、Emby 等内网服务发布成公网 HTTPS 域名。六步配置 Zero Trust 隧道与域名路由，附 DNS 记录冲突、Error 1033、502 Bad Gateway 排错经验。"
+keywords: ["Cloudflare Tunnel", "内网穿透", "Cloudflare Zero Trust", "无公网IP", "Emby 公网访问", "NAS 外网访问", "Error 1033"]
 slug: "Cloudflare-Tunnel"
-tags: ["公网", "NAS", "网络"]
+tags: ["公网", "NAS", "网络", "Cloudflare Tunnel", "Cloudflare", "内网穿透", "Emby"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

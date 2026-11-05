@@ -1,10 +1,11 @@
 ---
-title: "腾讯 CodeBuddy 接入 LucooNet API Key 教程"
+title: "腾讯 CodeBuddy 接入中转 API 教程：必选 token 分组，自定义模型一次配好"
 date: 2026-05-09T11:00:00+08:00
 lastmod: 2026-05-09T11:00:00+08:00
-description: "从 LucooNet 创建 API Key、正确选择 token 分组，到在腾讯 CodeBuddy 中添加自定义 OpenAI 兼容模型的完整步骤。"
+description: "腾讯 CodeBuddy 添加自定义 OpenAI 兼容模型：在 LucooNet 创建 API Key 时必须选择 token 分组，安装登录 CodeBuddy IDE，在模型设置里填写 API 信息并刷新选择模型。附模型不能用、API Key 无效、看不到新模型的排查。"
+keywords: ["腾讯 CodeBuddy", "CodeBuddy", "CodeBuddy 自定义模型", "CodeBuddy API", "token 分组", "OpenAI 兼容 API"]
 slug: "tencent-codebuddy-lucoonet"
-tags: ["CodeBuddy", "AI", "OpenAI", "LucooNet", "中转站"]
+tags: ["CodeBuddy", "AI", "OpenAI", "LucooNet", "中转站", "腾讯 CodeBuddy", "API 中转"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

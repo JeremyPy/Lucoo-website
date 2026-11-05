@@ -1,10 +1,11 @@
 ---
-title: "OpenClaw 接入 Lucoo 中转站教程"
+title: "OpenClaw 接入中转 API 教程：配置 Lucoo OpenAI 兼容模型供应商"
 date: 2026-06-24T10:06:00+08:00
 lastmod: 2026-06-24T10:06:00+08:00
-description: "安装 OpenClaw 后，使用 Lucoo 中转站 API Key 配置 OpenAI 兼容模型供应商的操作步骤。"
+description: "OpenClaw 可把 AI Agent 接到 Telegram、Discord、Slack 等渠道。本文说明安装 OpenClaw、启动初始化，用 Lucoo API Key 与 cc.lucoo.net/v1 添加 OpenAI 兼容模型供应商并测试渠道，附 API Key 错误、无响应、渠道收不到消息排查。"
+keywords: ["OpenClaw", "OpenClaw API", "OpenClaw 中转", "OpenClaw 配置", "OpenAI 兼容 API", "Lucoo"]
 slug: "openclaw-lucoo-relay"
-tags: ["OpenClaw", "AI", "Bot", "中转站"]
+tags: ["OpenClaw", "AI", "Bot", "中转站", "Lucoo", "API 中转"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

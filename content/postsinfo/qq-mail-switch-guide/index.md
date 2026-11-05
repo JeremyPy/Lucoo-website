@@ -1,10 +1,11 @@
 ---
-title: "QQ 邮箱切换教程：英文邮箱和 Foxmail 删除后重建"
+title: "QQ 邮箱英文邮箱与 Foxmail 地址切换教程：删除后重建"
 date: 2026-05-20T10:00:32+08:00
 lastmod: 2026-05-20T10:00:32+08:00
-description: "讲清楚 QQ 邮箱、英文邮箱和 Foxmail 地址的切换方式，适合需要快速更换邮箱地址的场景。"
+description: "QQ 邮箱如何创建英文邮箱和 Foxmail 邮箱地址：登录后进入账号与安全、账号管理完成创建，用后删除再重新创建，适合需要快速更换邮箱地址的场景，并解答删除后能否重复创建。"
+keywords: ["QQ邮箱", "QQ 英文邮箱", "Foxmail 邮箱", "QQ 邮箱别名", "更换邮箱地址"]
 slug: "qq-mail-foxmail-switch"
-tags: ["QQ邮箱", "Foxmail", "邮箱", "FlowPilot"]
+tags: ["QQ邮箱", "Foxmail", "邮箱", "FlowPilot", "英文邮箱"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

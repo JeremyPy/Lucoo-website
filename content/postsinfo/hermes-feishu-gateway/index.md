@@ -1,10 +1,11 @@
 ---
-title: "Hermes Agent 接入飞书机器人教程（小白版）"
+title: "Hermes Agent 接入飞书机器人：手机发消息就能调用 AI（小白版）"
 date: 2026-06-19T01:58:00+08:00
 lastmod: 2026-06-19T01:58:00+08:00
-description: "从飞书开放平台创建机器人、配置长连接事件，到在服务器上启动 Hermes Gateway、完成配对和 /sethome 的完整实操教程。"
+description: "把 Hermes Agent 接到飞书机器人，在手机飞书里发消息即可让服务器上的 Hermes 回复：创建应用、配置权限与长连接事件、运行 Hermes Gateway 向导、安装 systemd 服务、配对与 /sethome，附不回复、No home channel 等排错。"
+keywords: ["Hermes 飞书", "飞书机器人", "Hermes Gateway", "飞书 AI 机器人", "飞书长连接", "飞书 WebSocket"]
 slug: "hermes-feishu-gateway"
-tags: ["Hermes Agent", "飞书", "Feishu", "Lark", "AI Agent", "机器人", "Lucoo"]
+tags: ["Hermes Agent", "飞书", "Feishu", "Lark", "AI Agent", "机器人", "Lucoo", "Hermes Gateway", "飞书机器人"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

@@ -1,10 +1,11 @@
 ---
-title: "FlowPilot 扩展怎么更新：git pull、GitHub Desktop 与手动覆盖"
+title: "FlowPilot 扩展更新教程：git pull、GitHub Desktop、手动覆盖 3 种方式"
 date: 2026-05-20T10:00:32+08:00
 lastmod: 2026-05-20T10:00:32+08:00
-description: "把扩展更新、浏览器重新加载和本地改动备份讲清楚，避免文件更新了但浏览器还在跑旧版本。"
+description: "FlowPilot 浏览器扩展的 3 种更新方式：GitHub Desktop、git pull 和手动下载覆盖，更新后如何重新加载扩展、备份本地改动，解决文件已更新但浏览器仍运行旧版本的问题，并给出推荐更新策略。"
+keywords: ["FlowPilot 更新", "浏览器扩展更新", "git pull", "GitHub Desktop", "重新加载扩展"]
 slug: "flowpilot-update-extension"
-tags: ["FlowPilot", "浏览器扩展", "教程"]
+tags: ["FlowPilot", "浏览器扩展", "教程", "git", "GitHub Desktop"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

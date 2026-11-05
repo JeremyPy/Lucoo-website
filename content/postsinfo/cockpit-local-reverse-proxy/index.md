@@ -1,10 +1,11 @@
 ---
-title: "Cockpit 本地反代与多账号管理教程"
+title: "Cockpit 教程：Codex 本地反代 + 多 ChatGPT 账号自动切换"
 date: 2026-05-14T10:00:00+08:00
 lastmod: 2026-05-14T10:00:00+08:00
-description: "从下载安装 Cockpit，到配置 Lucoo 中转站 API Key、ChatGPT 账号登录、多账号集合、本地反代和常见问题排查的完整新手教程。"
+description: "Cockpit 本地反代与多账号管理新手教程：下载安装，配置 Lucoo 中转站 API Key 写入 Codex，添加 ChatGPT 账号查看额度，建立多账号集合实现自动切换，并介绍会话管理、唤醒任务、导出账号配置等常用功能。"
+keywords: ["Cockpit", "Cockpit Tools", "Codex 本地反代", "Codex 多账号", "ChatGPT 多账号切换", "Codex 中转"]
 slug: "cockpit-local-reverse-proxy"
-tags: ["Cockpit", "Codex", "OpenAI", "中转站", "本地反代"]
+tags: ["Cockpit", "Codex", "OpenAI", "中转站", "本地反代", "多账号", "ChatGPT"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

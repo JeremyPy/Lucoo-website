@@ -1,10 +1,11 @@
 ---
-title: "ChatGPT 账号渠道 1 操作手册"
+title: "ChatGPT 账号渠道 1 登录手册：用卡密取邮箱验证码完成网页登录"
 date: 2026-05-10T17:18:24+08:00
 lastmod: 2026-05-10T17:18:24+08:00
-description: "ChatGPT 账号渠道 1 的卡密查看、邮箱取件、验证码获取和网页登录步骤。"
+description: "ChatGPT 账号渠道 1 首次登录教程：从订单找到完整卡密，进入邮箱取件工具获取验证码，在网页完成 ChatGPT 登录。附验证码错误、取件工具看不到验证码、登录页面卡住等常见问题与安全提醒。"
+keywords: ["ChatGPT 账号登录", "ChatGPT 验证码", "ChatGPT 邮箱验证码", "邮箱取件", "卡密"]
 slug: "chatgpt-account-channel-1-manual"
-tags: ["ChatGPT", "AI", "账号登录"]
+tags: ["ChatGPT", "AI", "账号登录", "验证码", "操作手册"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

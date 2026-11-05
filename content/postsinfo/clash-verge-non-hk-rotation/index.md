@@ -1,10 +1,11 @@
 ---
-title: "Clash Verge 非港轮询配置：自动注入负载均衡分组"
+title: "Clash Verge 非港节点轮询：全局扩展脚本自动加负载均衡分组"
 date: 2026-05-20T10:00:32+08:00
 lastmod: 2026-05-20T10:00:32+08:00
-description: "通过全局扩展脚本给 Clash Verge 添加非港轮询分组，减少重复手动切节点。"
+description: "不想每次手动切节点？通过 Clash Verge 全局扩展脚本自动注入「🔁 非港轮询」负载均衡分组：替换并保存脚本、在代理页选择分组、确认运行模式，附分组不显示、脚本格式报错的排查方法。"
+keywords: ["Clash Verge", "Clash Verge 负载均衡", "非港节点", "节点轮询", "扩展脚本", "Clash 配置"]
 slug: "clash-verge-non-hk-rotation"
-tags: ["Clash Verge", "代理", "教程"]
+tags: ["Clash Verge", "代理", "教程", "负载均衡", "节点轮询"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

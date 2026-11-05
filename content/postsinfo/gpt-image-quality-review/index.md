@@ -1,10 +1,11 @@
 ---
-title: "GPT Image 三款模型画质档位实测"
+title: "GPT Image 2.5 vs GPT Image 2 实测：low 到 max 五档画质与 4K 对比"
 date: 2026-10-19T11:00:00+08:00
 lastmod: 2026-10-19T12:40:00+08:00
-description: "用 Lucoo 官方 Key 对比 openai/gpt-image-2.5-flare、openai/gpt-image-2.5-sunburst 和 openai/gpt-image-2，在 1536×1024 与 3840×2160 上测试 low 到 max。"
+description: "用同一提示词实测 openai/gpt-image-2.5-flare、gpt-image-2.5-sunburst 与 gpt-image-2，在 1536×1024 和 3840×2160（4K）下对比 low 到 max 各档画质：日常成图选 high，Image 2 只支持三档，xhigh / max 会返回 400。"
+keywords: ["GPT Image 2.5", "gpt-image-2.5-flare", "gpt-image-2.5-sunburst", "gpt-image-2", "GPT Image 画质对比", "GPT Image 4K", "OpenAI 生图 API"]
 slug: "gpt-image-quality-review"
-tags: ["生图", "GPT Image", "中转站", "OpenAI"]
+tags: ["生图", "GPT Image", "中转站", "OpenAI", "GPT Image 2.5", "gpt-image-2.5-flare", "gpt-image-2.5-sunburst", "AI 生图评测"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

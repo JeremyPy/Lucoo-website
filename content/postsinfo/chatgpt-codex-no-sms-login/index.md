@@ -1,11 +1,11 @@
 ---
-title: "ChatGPT 无需手机号短信验证使用 Codex客户端"
+title: "Codex 免手机号登录：ChatGPT Session 生成 auth.json 导入 Cockpit（新账号已失效）"
 date: 2026-07-22T12:58:22+08:00
 lastmod: 2026-07-24T10:00:00+08:00
-description: "【重要】截止 2026-07-23 该方法新账号无法使用（403）；已授权账号无影响。历史文档：ChatGPT Session 生成 auth.json 导入 Cockpit。"
+description: "【重要】截止 2026-07-23 该方法新账号无法使用（会出现 403），已授权账号不受影响。历史文档：不接收短信验证码，用浏览器 ChatGPT Session 生成 Codex 的 auth.json 并导入 Cockpit，附导入失败、仍是旧账号等常见问题。"
 slug: "chatgpt-codex-no-sms-login"
-tags: ["ChatGPT", "Codex", "Cockpit", "auth.json", "Agent Identity", "无需验证码", "免短信", "无需手机号登录"]
-keywords: ["Codex Agent Identity", "无需手机号登录 Codex", "Codex 无需验证码", "Codex 免短信", "Codex 免接码", "Codex login without phone", "Codex no SMS verification", "agent_identity", "auth.json", "Cockpit"]
+tags: ["ChatGPT", "Codex", "Cockpit", "auth.json", "Agent Identity", "无需验证码", "免短信", "无需手机号登录", "Codex 登录"]
+keywords: ["Codex Agent Identity", "无需手机号登录 Codex", "Codex 无需验证码", "Codex 免短信", "Codex 免接码", "Codex login without phone", "Codex no SMS verification", "agent_identity", "auth.json", "Cockpit", "Codex 免手机号", "ChatGPT Session", "Codex auth.json 生成"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

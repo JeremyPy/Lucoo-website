@@ -1,10 +1,11 @@
 ---
-title: "clawdbot/moltbot/OpenClaw 安装 + Telegram 接入（新手一步一步）"
+title: "OpenClaw（原 Clawdbot / Moltbot）安装教程：接入 Telegram Bot 一步步来"
 date: 2026-01-30
 lastmod: 2026-01-30
-description: "从服务器准备到 Telegram Bot 接入，全流程实操记录"
+description: "OpenClaw（原 Clawdbot、Moltbot）新手实操：服务器配置建议、两种安装方式、Quick Start、选择模型供应商、创建 Telegram Bot 并粘贴 Token、安装 Skills 与 Hooks、Web 控制台使用，附 Telegram 不回消息和 autoSelectFamily=false 报错处理。"
+keywords: ["OpenClaw", "Clawdbot", "Moltbot", "OpenClaw 安装", "OpenClaw Telegram", "Telegram Bot", "AI Agent"]
 slug: "openclaw-telegram-setup"
-tags: ["教程", "AI", "Bot"]
+tags: ["教程", "AI", "Bot", "OpenClaw", "Clawdbot", "Moltbot", "Telegram"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true

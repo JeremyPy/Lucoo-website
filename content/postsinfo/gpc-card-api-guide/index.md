@@ -1,10 +1,11 @@
 ---
-title: "GPC 卡密与 API 使用说明：充值卡密、API Key 与自动化接入"
+title: "GPC 卡密使用说明：充值卡密直冲 vs API 卡密接入自动化"
 date: 2026-05-20T10:00:32+08:00
 lastmod: 2026-05-20T10:00:32+08:00
-description: "区分 GPC 充值卡密和 API 卡密，说明自动化扩展、短信 Helper 和系统接入时该怎么配置。"
+description: "一文分清 GPC 充值卡密和 API 卡密：方案一用充值卡密在 GPC 前台创建充值任务直冲，方案二购买 API 次数套餐、兑换 API Key 填入自动化扩展。附卡密能否互用、忘记 API Key、何时扣减次数等常见问题。"
+keywords: ["GPC", "GPC 卡密", "GPC 充值卡密", "GPC API Key", "ChatGPT Plus 充值", "自动化扩展"]
 slug: "gpc-card-api-key-flowpilot"
-tags: ["GPC", "API", "ChatGPT Plus", "自动化"]
+tags: ["GPC", "API", "ChatGPT Plus", "自动化", "卡密", "FlowPilot"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true
