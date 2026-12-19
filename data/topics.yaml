@@ -1,0 +1,19 @@
+# name 与原有标签一致。只有提供独立导读的标签页进入站点地图。
+- name: Codex
+  title: Codex 接入与配置教程
+  intro: 桌面版、命令行和编辑器插件的配置位置各不相同。按你使用的版本查找 API Key、config.toml 和 auth.json 的设置方法，也可以用 CC Switch 管理多个供应商。
+- name: Claude Code
+  title: Claude Code 接入与多任务实战
+  intro: 第一次配置 Claude Code，可以从 CC Switch 和令牌分组开始。已经能正常对话的读者，可以接着看如何用 Orca 让 Claude Code 和 Codex 分开处理任务。
+- name: OpenClaw
+  title: OpenClaw 安装与模型接入教程
+  intro: 如果你还没有装好 OpenClaw，先看安装与 Telegram Bot 教程。已有运行环境时，直接查看如何添加 OpenAI 兼容的模型供应商和测试 API。
+- name: GPT Image
+  title: GPT Image 画质、速度与 4K 生图实测
+  intro: 同一段提示词换用不同画质档位，人物细节和生成耗时有什么变化？在 GPT Image 2、2.5 和 2.6 的实测里，可以打开原图对照，也可以按尺寸查看耗时。
+- name: 中转站
+  title: AI 中转站教程与客户端配置
+  intro: 创建密钥后，先确认令牌分组支持想用的模型，再按客户端填写请求地址。这里汇总了常用编程工具、聊天客户端和智能体的具体配置，以及中转 API 的生图测试。
+- name: Cloudflare
+  title: Cloudflare 域名、Tunnel 与邮件配置
+  intro: 从域名注册和 DNS 管理开始，了解如何用 Cloudflare Tunnel 访问没有公网 IP 的设备，以及如何配置邮件接收和子域名。

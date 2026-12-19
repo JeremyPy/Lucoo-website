@@ -1,0 +1,91 @@
+{{- /* The same URL, title and image feed HTML, sharing cards and JSON-LD. */ -}}
+{{- $title := .Params.seoTitle | default .Title -}}
+{{- $description := or .Description .Params.summary site.Params.description | plainify | htmlUnescape -}}
+{{- $url := .Permalink -}}
+{{- $index := partial "indexable.html" . -}}
+{{- if eq .Kind "taxonomy" -}}
+  {{- $title = partial "taxonomy-title.html" . -}}
+  {{- $description = printf "通过%s浏览 Lucoo 的技术教程和测评。" $title -}}
+{{- else if eq .Kind "term" -}}
+  {{- $title = printf "%s相关文章" .Title -}}
+  {{- $names := slice -}}
+  {{- range first 2 .RegularPages.ByDate.Reverse }}{{ $names = $names | append .Title }}{{ end -}}
+  {{- $description = printf "阅读 Lucoo 的 %d 篇%s，包含%s。" (len .RegularPages) $title (delimit $names "、") -}}
+  {{- if $index -}}
+    {{- $topic := index (where site.Data.topics "name" .Title) 0 -}}
+    {{- $title = $topic.title -}}
+    {{- $description = $topic.intro -}}
+  {{- end -}}
+{{- else if eq .Kind "404" -}}
+  {{- $title = "页面未找到" -}}
+  {{- $description = "这个链接没有对应的内容。可以搜索文章或返回 Lucoo 首页。" -}}
+{{- end -}}
+{{- if or (eq .Kind "term") (and .IsSection (ne .Section "guides")) -}}
+  {{- $pager := .Paginate .RegularPages.ByDate.Reverse -}}
+  {{- if gt $pager.PageNumber 1 -}}
+    {{- $url = $pager.URL | absURL -}}
+    {{- $title = printf "%s · 第 %d 页" $title $pager.PageNumber -}}
+    {{- $description = printf "第 %d 页，%s" $pager.PageNumber $description -}}
+  {{- end -}}
+  {{- with $pager.Prev }}<link rel="prev" href="{{ .URL | absURL }}">{{ end -}}
+  {{- with $pager.Next }}<link rel="next" href="{{ .URL | absURL }}">{{ end -}}
+{{- end -}}
+{{- $heading := $title -}}
+{{- if not .IsHome }}{{ $title = printf "%s · %s" $title site.Title }}{{ end -}}
+{{- $image := (resources.Get "img/flight/day.webp").Fill "1200x630 Right jpg q87" -}}
+{{- with .Params.featureimage -}}
+  {{- with $.Resources.GetMatch . -}}
+    {{- $image = . -}}
+  {{- end -}}
+{{- end -}}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+<meta name="author" content="{{ site.Params.author.name }}">
+<meta name="robots" content="{{ if $index }}max-image-preview:large{{ else }}noindex,follow{{ end }}">
+{{- if ne .Kind "404" }}
+<link rel="canonical" href="{{ $url }}">
+<meta property="og:url" content="{{ $url }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:image" content="{{ $image.Permalink }}">
+<meta property="og:image:width" content="{{ $image.Width }}">
+<meta property="og:image:height" content="{{ $image.Height }}">
+<meta property="og:image:alt" content="{{ if .IsPage }}{{ .Title }}{{ else }}Lucoo 飞行小猪{{ end }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+<meta name="twitter:image" content="{{ $image.Permalink }}">
+{{- $author := dict "@type" "Person" "name" site.Params.author.name "url" site.Home.Permalink -}}
+{{- $schema := dict "@context" "https://schema.org" "url" $url "description" $description "inLanguage" "zh-CN" "image" $image.Permalink -}}
+{{- if .IsHome -}}
+  {{- $schema = merge $schema (dict "@type" "WebSite" "name" site.Title "publisher" $author) -}}
+{{- else if .IsPage -}}
+  {{- $iso := "2006-01-02T15:04:05Z07:00" -}}
+  {{- $schema = merge $schema (dict "@type" "BlogPosting" "headline" .Title "mainEntityOfPage" $url "articleSection" .CurrentSection.Title "author" $author "publisher" $author "wordCount" .WordCount) -}}
+  {{- with .PublishDate }}
+<meta property="article:published_time" content="{{ .Format $iso }}">
+    {{- $schema = merge $schema (dict "datePublished" (.Format $iso)) -}}
+  {{- end -}}
+  {{- with .Lastmod }}
+<meta property="article:modified_time" content="{{ .Format $iso }}">
+    {{- $schema = merge $schema (dict "dateModified" (.Format $iso)) -}}
+  {{- end -}}
+{{- else -}}
+  {{- $schema = merge $schema (dict "@type" "CollectionPage" "name" $heading "isPartOf" (dict "@type" "WebSite" "name" site.Title "url" site.Home.Permalink)) -}}
+{{- end }}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+{{- if and site.Params.enableStructuredBreadcrumbs (not .IsHome) -}}
+  {{- $crumbs := slice (dict "@type" "ListItem" "name" "首页" "item" site.Home.Permalink "position" 1) -}}
+  {{- if .IsPage -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "name" .CurrentSection.Title "item" .CurrentSection.Permalink "position" 2) -}}
+  {{- end -}}
+  {{- if eq .Kind "term" -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "name" (partial "taxonomy-title.html" .Parent) "item" .Parent.Permalink "position" 2) -}}
+  {{- end -}}
+  {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "name" $heading "item" $url "position" (add 1 (len $crumbs))) }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs | jsonify | safeJS }}</script>
+{{- end }}
+{{- end }}

@@ -1,0 +1,29 @@
+{{- /* Resolve local resources the same way as Hugo's embedded link hook. */ -}}
+{{- $url := urls.Parse .Destination -}}
+{{- $href := $url.String -}}
+{{- $label := .Text -}}
+{{- $event := "" -}}
+{{- $external := in (slice "http" "https") $url.Scheme -}}
+{{- if $external -}}
+  {{- $key := strings.TrimSuffix "/" (print $url.Host $url.Path) -}}
+  {{- if and (eq (.Text | plainify | htmlUnescape) .Destination) (not $url.RawQuery) (not $url.Fragment) -}}
+    {{- with index site.Data.link_labels $key }}{{ $label = . }}{{ end -}}
+  {{- end -}}
+  {{- if eq $url.Host "lucoo.net" -}}
+    {{- $external = false -}}
+    {{- if eq $key "lucoo.net" }}{{ $href = site.Home.RelPermalink }}{{ end -}}
+  {{- else if eq (strings.TrimSuffix "/" $href) (strings.TrimSuffix "/" site.Params.services.shop) -}}
+    {{- $event = "shop_click" -}}
+  {{- else if in (slice (urls.Parse site.Params.services.relay).Host "cc.lucoo.net" "apicc.lucoo.net") $url.Host -}}
+    {{- $event = "relay_click" -}}
+  {{- end -}}
+{{- else if and $href (not $url.IsAbs) (not (hasPrefix $href "#")) -}}
+  {{- $path := strings.TrimPrefix "./" $url.Path -}}
+  {{- with or (.PageInner.GetPage $path) (.PageInner.Resources.Get $path) (resources.Get $path) -}}
+    {{- $href = .RelPermalink -}}
+    {{- with $url.RawQuery }}{{ $href = printf "%s?%s" $href . }}{{ end -}}
+    {{- with $url.Fragment }}{{ $href = printf "%s#%s" $href . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+<a href="{{ $href }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if and $external (.Page.Params.externalLinkForceNewTab | default site.Params.article.externalLinkForceNewTab) }} target="_blank" rel="noopener noreferrer"{{ end }}{{ with $event }} data-event="{{ . }}"{{ end }}>{{ $label | safeHTML }}</a>
+{{- /* Keep inline whitespace controlled by Markdown. */ -}}

@@ -14,7 +14,7 @@ featureimage: "cover.png"
 
 Codex App 是桌面客户端，适合不想一直在终端里操作的用户。配置 Lucoo 时，核心仍然是两个文件：`auth.json` 和 `config.toml`。
 
-<div style="border:2px solid #ef4444;background:#fff1f2;color:#991b1b;padding:14px 16px;border-radius:12px;font-size:18px;font-weight:700;line-height:1.7;margin:18px 0;">
+<div class="lucoo-token-warning-block">
 重点：如果你之前用 ChatGPT 官方账号登录过 Codex App，请先退出旧登录，再按本文写入 Lucoo API Key。否则客户端可能继续走旧账号。</div>
 
 ![Codex App Lucoo 配置示意图](codex-app-config.png)

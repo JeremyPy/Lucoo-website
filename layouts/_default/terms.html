@@ -1,0 +1,16 @@
+{{ define "main" }}
+  <div class="container archive">
+    {{ partial "breadcrumbs.html" . }}
+    <header class="page-heading">
+      <h1>{{ partial "taxonomy-title.html" . }}</h1>
+      <p>选择感兴趣的话题，查看相关文章。</p>
+    </header>
+    <div class="tag-directory">
+      {{ range .Data.Terms.ByCount }}
+        <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} <span>{{ .Count }}</span></a>
+      {{ else }}
+        <p>这里还没有文章。<a href="{{ "postsinfo/" | relURL }}">浏览技术分享</a></p>
+      {{ end }}
+    </div>
+  </div>
+{{ end }}

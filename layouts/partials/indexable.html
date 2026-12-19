@@ -1,0 +1,6 @@
+{{- /* Only curated terms should compete with their original articles. */ -}}
+{{- $allow := not (in (slice "404" "taxonomy") .Kind) -}}
+{{- if eq .Kind "term" -}}
+  {{- $allow = and (eq .Section "tags") (gt (len (where site.Data.topics "name" .Title)) 0) -}}
+{{- end -}}
+{{- return (and $allow (not .Params.noindex) (not .Params.excludeFromSearch)) -}}

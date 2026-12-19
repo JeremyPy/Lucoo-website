@@ -10,7 +10,7 @@ tags: ["Orca", "Codex", "Claude Code", "多智能体", "Git worktree"]
 categories: ["技术分享"]
 showTableOfContents: true
 showSummary: true
-featureimage: "cover.webp"
+featureimage: "orca-journal.webp"
 ---
 
 我试 Orca，是因为手头的任务越来越多，终端也跟着越开越多。一个在等我回话，一个在跑预览，过一会儿切回来，先得敲个 `pwd` 才敢继续。写代码花多少时间另说，光找刚才那个窗口就够打断思路了。

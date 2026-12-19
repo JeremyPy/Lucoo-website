@@ -32,7 +32,7 @@ enableEmoji = true
 # 分页
 # =========================
 [pagination]
-  pagerSize = 102 # 每页文章数量（列表页分页）
+  pagerSize = 12 # 每页文章数量（列表页分页）
 
 # =========================
 # 图片处理
@@ -53,8 +53,6 @@ enableEmoji = true
 # 站点地图
 # =========================
 [sitemap]
-  changefreq = "daily" # 更新频率
-  priority = 0.7 # 站点地图优先级
   filename = "sitemap.xml" # 站点地图文件名
 
 # =========================
@@ -67,8 +65,8 @@ enableEmoji = true
 # 相关文章
 # =========================
 [related]
-  threshold = 0 # 相关性阈值，越低越容易触发
-  toLower = false # 是否统一转小写
+  threshold = 45 # 优先推荐有共同话题的文章
+  toLower = true # 是否统一转小写
 
   [[related.indices]]
     name = "tags"
@@ -76,7 +74,7 @@ enableEmoji = true
 
   [[related.indices]]
     name = "categories"
-    weight = 100
+    weight = 10
 
   [[related.indices]]
     name = "series"
@@ -129,179 +127,40 @@ enableEmoji = true
 # 主题参数（Blowfish）
 # =========================
 [params]
-  description = "Lucoo — 记录、思考与观察" # 站点描述（用于 SEO/社交分享）
-
-  # 主题配色方案（对应 themes/blowfish/assets/css/schemes/）
-  colorScheme = "blowfish"
-
-  # 默认外观：light / dark
-  defaultAppearance = "dark"
-
-  # 跟随系统暗黑模式
-  autoSwitchAppearance = true
-
-  # 启用无障碍辅助（键盘导航、ARIA）
-  enableA11y = false
-
-  # 启用站内搜索（需要 home JSON 输出）
-  enableSearch = true
-
-  # 代码块复制按钮
-  enableCodeCopy = true
-
-  # 结构化面包屑（利于 SEO）
-  enableStructuredBreadcrumbs = true
-
-  # 列表页主内容来源（影响首页“最近文章”）
+  description = "Lucoo 提供 Codex、Claude Code、OpenCode 等 AI 工具的中转 API 接入教程，分享模型实测、客户端配置和 VPS 测评。"
   mainSections = ["postsinfo", "vpstest"]
-
-  # 关闭图片优化（默认 false = 开启优化）
-  disableImageOptimization = false
+  defaultAppearance = "light"
+  autoSwitchAppearance = true
+  enableSearch = true
+  enableCodeCopy = true
+  enableStructuredBreadcrumbs = true
   disableImageOptimizationMD = false
+  fingerprintAlgorithm = "sha384"
 
-  # 是否隐藏页眉文字（只显示 Logo）
-  disableTextInHeader = false
-
-  # 默认背景图（用于首页/列表/文章 Hero）
-  defaultBackgroundImage = "/img/background.svg"
-
-  # 默认卡片封面图（文章没有 featureimage 时使用）
-  defaultFeaturedImage = "/img/featured.svg"
-
-  # 默认社交分享图（Open Graph / Twitter Cards）
-  defaultSocialImage = "/img/blowfish_banner.png"
-
-  # 页眉 Logo（留空则不显示图标）
-  logo = ""
-
-  # 外链封面图是否热链
-  hotlinkFeatureImage = false
-
-  # 高亮当前菜单
-  highlightCurrentMenuArea = true
-
-  # 智能目录（自动折叠）
-  smartTOC = true
-  smartTOCHideUnfocusedChildren = false
-
-  # 资源指纹算法（用于缓存）
-  fingerprintAlgorithm = "sha512"
-
-  # -------------------------
-  # 站点所有者信息（用于作者卡片、首页等）
-  # -------------------------
   [params.author]
-    name = "Lucoo" # 作者名称
-    image = "img/logo.svg" # 作者头像
-    headline = "" # 作者一句话
-    bio = "专注 VPS/主机评测与结构化对比，强调可复用的数据指标与清晰的购买建议。" # 作者简介
-    links = [
-      { github = "https://github.com/" },
-      { x-twitter = "https://twitter.com/" },
-      { youtube = "https://www.youtube.com/" },
-      { linkedin = "https://www.linkedin.com/" },
-      { facebook = "https://www.facebook.com/" },
-    ]
+    name = "Lucoo"
+    image = "img/logo.svg"
 
-  # -------------------------
-  # 头部布局
-  # -------------------------
-  [params.header]
-    layout = "fixed" # basic / fixed / fixed-fill / fixed-gradient / fixed-fill-blur
-
-  # -------------------------
-  # 底部布局
-  # -------------------------
-  [params.footer]
-    showMenu = true # 显示页脚菜单
-    showCopyright = true # 显示版权
-    showThemeAttribution = false # 是否显示主题署名
-    showAppearanceSwitcher = true # 显示暗黑/明亮切换
-    showScrollToTop = true # 显示回到顶部按钮
-
-  # -------------------------
-  # 首页布局
-  # -------------------------
   [params.homepage]
-    layout = "hero" # page / profile / hero / background / card / custom
-    showRecent = true # 显示最近文章
-    showRecentItems = 6 # 最近文章数量
-    showMoreLink = true # 显示“更多”按钮
-    showMoreLinkDest = "postsinfo" # “更多”跳转到哪个栏目
-    cardView = true # 是否用卡片展示
-    cardViewScreenWidth = false # 卡片是否占满宽度
-    layoutBackgroundBlur = false # 背景虚化
-    disableHeroImageFilter = false
+    layout = "custom"
+    showRecentItems = 6
 
-  # -------------------------
-  # 文章页设置
-  # -------------------------
   [params.article]
-    showDate = false # 是否显示日期
-    showViews = false # 是否显示阅读量（需 Firebase 配置）
-    showLikes = false # 是否显示点赞（需 Firebase 配置）
-    showDateOnlyInArticle = false
-    showDateUpdated = false
-    showAuthor = false
-    showHero = true
-    heroStyle = "background" # basic / big / background / thumbAndBackground
-    layoutBackgroundBlur = true
-    layoutBackgroundHeaderSpace = true
-    showBreadcrumbs = true
-    showDraftLabel = true
+    externalLinkForceNewTab = true
+    showTableOfContents = true
     showHeadingAnchors = true
-    showPagination = true
-    showReadingTime = true
-    showTableOfContents = true
-    showRelatedContent = true
-    relatedContentLimit = 6
-    showTaxonomies = true
-    showAuthorsBadges = true
     showZenMode = true
+    showRelatedContent = true
+    relatedContentLimit = 3
 
-  # -------------------------
-  # 列表页设置（![1769674994063](image/hugo/1769674994063.png)/测评列表）
-  # -------------------------
-  [params.list]
-    showHero = true
-    heroStyle = "background"
-    layoutBackgroundBlur = true
-    layoutBackgroundHeaderSpace = false
-    showBreadcrumbs = false
-    showSummary = true
-    showViews = false
-    showLikes = false
-    showTableOfContents = true
-    showCards = true
-    orderByWeight = true
-    groupByYear = false
-    cardView = true
-    cardViewScreenWidth = false
-    constrainItemsWidth = false
-
-  # -------------------------
-  # 分类/标签页设置
-  # -------------------------
-  [params.taxonomy]
-    showTermCount = true
-    showHero = true
-    heroStyle = "background"
-    showBreadcrumbs = false
-    showViews = false
-    showLikes = false
-    showTableOfContents = true
-    cardView = false
-
-  [params.term]
-    showHero = true
-    heroStyle = "background"
-    showBreadcrumbs = false
-    showViews = false
-    showLikes = false
-    showTableOfContents = true
-    groupByYear = false
-    cardView = true
-    cardViewScreenWidth = false
+  # 服务入口与群邀请统一在此维护
+  [params.services]
+    relay = "https://api.lucoo.net"
+    shop = "https://pay.ldxp.cn/shop/Lucoo"
+    telegram = "https://t.me/+QpGWaohfpUw3ZDY1"
+    qqNumber = "1081378039"
+    qqImage = "images/qq-lucoo-ai-group-qrcode.png"
+    qqInvite = "https://qm.qq.com/q/WXscESbS0w"
 
   # -------------------------
   # 站点验证（搜索引擎）
@@ -320,30 +179,26 @@ enableEmoji = true
     domain = "cloud.umami.is" # Umami 域名
     dataDomains = "lucoo.net" # 统计的域名（可多个，用逗号分隔）
     scriptName = "" # 自定义脚本名，留空使用 script.js
-    enableTrackEvent = true # 启用事件追踪
+    enableTrackEvent = false # 不重复发送浏览事件，入口点击由 assets/js/site.js 记录
 
-# =========================
-# 顶部菜单
-# =========================
+# 主导航
 [menu]
   [[menu.main]]
-    name = "技术分享"
-    pageRef = "postsinfo"
+    name = "首页"
+    pageRef = "/"
+    weight = 1
+
+  [[menu.main]]
+    name = "接入指南"
+    pageRef = "/guides"
     weight = 10
 
   [[menu.main]]
-    name = "VPS测评"
-    pageRef = "vpstest"
+    name = "技术分享"
+    pageRef = "/postsinfo"
     weight = 20
 
   [[menu.main]]
-    identifier = "relay"
-    name = "中转站地址"
-    url = "https://api.lucoo.net"
+    name = "VPS 测评"
+    pageRef = "/vpstest"
     weight = 30
-
-  [[menu.main]]
-    identifier = "shop"
-    name = "店铺地址"
-    url = "https://pay.ldxp.cn/shop/Lucoo"
-    weight = 40

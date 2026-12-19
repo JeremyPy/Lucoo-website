@@ -14,7 +14,7 @@ featureimage: "cover.png"
 
 这篇是给 Lucoo 客户直接看的版本。你只需要记住一句话：**兑换码先去后台兑换余额，Codex 里填的是自己创建的 `sk-` 开头 API Key，不是兑换码。**
 
-<div style="border:2px solid #ef4444;background:#fff1f2;color:#991b1b;padding:14px 16px;border-radius:12px;font-size:18px;font-weight:700;line-height:1.7;margin:18px 0;">
+<div class="lucoo-token-warning-block">
 重点：Codex 的 Base URL 固定填写 <code>https://cc.lucoo.net/v1</code>，结尾必须带 <code>/v1</code>。API Key 必须是 Lucoo 后台生成的 <code>sk-</code> 开头密钥。
 </div>
 

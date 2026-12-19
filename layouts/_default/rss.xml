@@ -1,0 +1,26 @@
+{{- $pages := .RegularPages.ByDate.Reverse -}}
+{{- if .IsHome }}{{ $pages = site.RegularPages.ByDate.Reverse }}{{ end -}}
+{{- if eq .Kind "taxonomy" }}{{ $pages = .Pages }}{{ end -}}
+{{- with site.Config.Services.RSS.Limit }}{{ if gt . 0 }}{{ $pages = first . $pages }}{{ end }}{{ end -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>{{ .Description | default site.Params.description }}</description>
+    <language>{{ site.LanguageCode }}</language>
+    {{ with .OutputFormats.Get "RSS" }}<atom:link href="{{ .Permalink }}" rel="self" type="application/rss+xml" />{{ end }}
+    {{ with .Lastmod }}<lastBuildDate>{{ .Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>{{ end }}
+    {{ range $pages }}
+      <item>
+        <title>{{ .Title }}</title>
+        <link>{{ .Permalink }}</link>
+        <guid>{{ .Permalink }}</guid>
+        {{ with .PublishDate }}<pubDate>{{ .Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>{{ end }}
+        <description>{{ or .Description .Summary .Title | plainify | htmlUnescape }}</description>
+        {{ $page := . }}
+        {{ with .Params.featureimage }}{{ with $page.Resources.GetMatch . }}<media:content url="{{ .Permalink }}" medium="image" />{{ end }}{{ end }}
+      </item>
+    {{ end }}
+  </channel>
+</rss>

@@ -1,0 +1,33 @@
+{{- $archive := .archive -}}
+{{- with .page }}
+<article class="post-card">
+  <a href="{{ .RelPermalink }}">
+    {{- $cover := resources.Get "img/flight/day.webp" -}}
+    {{- $article := . -}}
+    {{- with .Params.featureimage -}}
+      {{- with $article.Resources.GetMatch . }}{{ $cover = . }}{{ end -}}
+    {{- end -}}
+    {{- $anchor := cond (lt $cover.Width $cover.Height) "Top" "Center" -}}
+    {{- $sm := $cover.Fill (printf "400x225 %s webp q82" $anchor) -}}
+    {{- $md := $cover.Fill (printf "760x428 %s webp q83" $anchor) -}}
+    <div class="cover">
+      <img src="{{ $sm.RelPermalink }}" srcset="{{ $sm.RelPermalink }} 400w, {{ $md.RelPermalink }} 760w"
+        sizes="{{ if $archive }}(max-width: 620px) 92vw, 244px{{ else }}(max-width: 620px) 92vw, (max-width: 920px) 44vw, (max-width: 1260px) 30vw, 380px{{ end }}"
+        width="760" height="428" decoding="async" loading="lazy" alt="">
+    </div>
+    <div class="post-teaser">
+      <div class="post-meta">
+        <span>{{ with .Params.tags }}{{ index . 0 }}{{ else }}{{ .CurrentSection.Title }}{{ end }}</span>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time>
+        <span>{{ .ReadingTime }} 分钟阅读</span>
+      </div>
+      {{ if $archive }}
+        <h2>{{ .Title }}</h2>
+        <p>{{ or .Params.summary .Description (.Summary | plainify) }}</p>
+      {{ else }}
+        <h3>{{ .Title }}</h3>
+      {{ end }}
+    </div>
+  </a>
+</article>
+{{- end }}

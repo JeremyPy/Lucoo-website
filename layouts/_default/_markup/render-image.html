@@ -1,0 +1,19 @@
+{{- /* Keep screenshots sharp at reading size and reserve space before loading. */ -}}
+{{- $image := or (.Page.Resources.GetMatch .Destination) (resources.Get .Destination) -}}
+{{- $first := eq .Ordinal 0 -}}
+<figure>
+  {{- if and $image (ne $image.MediaType.SubType "svg") (not site.Params.disableImageOptimizationMD) -}}
+    {{- $small := $image.Fit "800x2000 webp q86" -}}
+    {{- $large := $image.Fit "1520x3800 webp q89" -}}
+    <img alt="{{ .PlainText }}" src="{{ $small.RelPermalink }}"
+      {{ if ne $small.Width $large.Width -}}
+        srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $large.RelPermalink }} {{ $large.Width }}w"
+        sizes="(max-width: 960px) 90vw, (max-width: 1230px) 62vw, 760px"
+      {{ end -}}
+      width="{{ $image.Width }}" height="{{ $image.Height }}" data-zoom-src="{{ $image.RelPermalink }}"
+      {{ if $first }}loading="eager" fetchpriority="high"{{ else }}loading="lazy"{{ end }} decoding="async">
+  {{- else -}}
+    <img alt="{{ .PlainText }}" src="{{ with $image }}{{ .RelPermalink }}{{ else }}{{ .Destination }}{{ end }}" loading="lazy" decoding="async">
+  {{- end -}}
+  {{- with .Title }}<figcaption>{{ . | markdownify }}</figcaption>{{ end -}}
+</figure>

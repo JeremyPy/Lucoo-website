@@ -1,0 +1,55 @@
+{{ define "main" }}
+  <div class="container post-page">
+    {{ partial "breadcrumbs.html" . }}
+    <article class="post-layout">
+      <header class="post-header">
+        <h1>{{ .Title }}</h1>
+        <div class="post-byline">
+          <span>{{ site.Params.author.name }}</span>
+          {{ $updated := gt (.Lastmod.Format "2006-01-02") (.PublishDate.Format "2006-01-02") }}
+          <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ if $updated }}更新于 {{ end }}{{ .Lastmod.Format "2006.01.02" }}</time>
+          <span>{{ partial "ui-icon.html" "clock" }} {{ .ReadingTime }} 分钟阅读</span>
+          {{ if site.Params.article.showZenMode }}
+            <button type="button" class="focus-mode js-only" aria-pressed="false">{{ partial "ui-icon.html" "focus" }}<span>专注阅读</span></button>
+          {{ end }}
+        </div>
+      </header>
+      <aside class="post-aside">
+        {{ if and (.Params.showTableOfContents | default site.Params.article.showTableOfContents) (in .TableOfContents "<ul") }}
+          <details class="post-toc" open>
+            <summary>文章目录 {{ partial "ui-icon.html" "down" }}</summary>
+            {{ .TableOfContents }}
+          </details>
+        {{ end }}
+        <div class="aside-services">
+          {{ with site.GetPage "/guides" }}<a href="{{ .RelPermalink }}">AI 接入指南 {{ partial "ui-icon.html" "arrow" }}</a>{{ end }}
+          {{ partial "service-links.html" "article" }}
+        </div>
+      </aside>
+      <div class="post-body">
+        <div class="article-content" data-area="content"{{ if site.Params.enableCodeCopy }} data-code-copy{{ end }}>{{ .Content }}</div>
+        {{ with .GetTerms "tags" }}
+          <nav class="post-tags" aria-label="文章标签">
+            {{ range . }}<a href="{{ .RelPermalink }}"># {{ .LinkTitle }}</a>{{ end }}
+          </nav>
+        {{ end }}
+        {{ if or .NextInSection .PrevInSection }}
+          <nav class="neighbors" aria-label="更多文章">
+            {{ with .NextInSection }}<a href="{{ .RelPermalink }}"><small>较新一篇</small>{{ .Title }}</a>{{ end }}
+            {{ with .PrevInSection }}<a href="{{ .RelPermalink }}"><small>较早一篇</small>{{ .Title }}</a>{{ end }}
+          </nav>
+        {{ end }}
+      </div>
+    </article>
+    {{ if site.Params.article.showRelatedContent }}
+      {{ with first site.Params.article.relatedContentLimit (site.RegularPages.Related .) }}
+        <section class="related">
+          <div class="section-heading"><h2>延伸阅读</h2></div>
+          <div class="post-grid">
+            {{ range . }}{{ partial "post-card.html" (dict "page" .) }}{{ end }}
+          </div>
+        </section>
+      {{ end }}
+    {{ end }}
+  </div>
+{{ end }}

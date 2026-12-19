@@ -1,23 +1,5 @@
 ---
 title: "Lucoo"
-description: "数据驱动的 VPS 与主机测评、对比与推荐"
+seoTitle: "Lucoo AI 中转站与接入教程 | Codex、Claude Code、OpenCode"
+description: "从创建 API Key 到发出第一条请求，跟着 Lucoo 图文教程接入 Codex、Claude Code、OpenCode 和 Cherry Studio。这里也有 AI 模型实测、VPS 测评、店铺和 QQ 交流群入口。"
 ---
-
-<div style="margin-top: 1rem; text-align: center;">
-  <div class="home-contact-links">
-    <a href="https://t.me/+QpGWaohfpUw3ZDY1" target="_blank" rel="noopener noreferrer">
-      TG群：https://t.me/+QpGWaohfpUw3ZDY1
-    </a>
-  </div>
-  <div class="home-action-links">
-    <a href="https://api.lucoo.net" target="_blank" rel="noopener noreferrer" class="home-action-button home-action-relay">
-      中转站地址：https://api.lucoo.net
-    </a>
-    <a href="https://pay.ldxp.cn/shop/Lucoo" target="_blank" rel="noopener noreferrer" class="home-action-button home-action-shop">
-      店铺地址：https://pay.ldxp.cn/shop/Lucoo
-    </a>
-    <button type="button" class="home-action-button home-action-qq" data-lucoo-qq-open>
-      加入QQ交流群：1081378039
-    </button>
-  </div>
-</div>

@@ -1,0 +1,41 @@
+# 前六项同时展示在首页。path 对应 content/postsinfo/ 下的目录名，网址由 Hugo 生成。
+- name: Codex
+  icon: codex-color
+  path: codex-app-lucoo-relay
+  note: 桌面版，配置登录文件和模型
+- name: Claude Code
+  icon: claude-color
+  path: claude-relay
+  note: 使用 CC Switch 切换供应商
+- name: OpenCode
+  icon: opencode
+  path: opencode-lucoo-relay
+  note: 设置 provider、baseURL 和密钥
+- name: Cherry Studio
+  icon: cherrystudio-color
+  path: cherry-studio-lucoo-client
+  note: 在图形界面添加模型，无需命令行
+- name: OpenClaw
+  icon: openclaw-color
+  path: openclaw-lucoo-relay
+  note: 配置 OpenAI 兼容的模型供应商
+- name: Hermes Agent
+  icon: hermesagent
+  path: hermes-agent-guide
+  note: 在终端安装 Agent 并连接模型
+- name: Codex CLI
+  icon: codex-color
+  path: codex-cli-lucoo-relay
+  note: 在 Windows、macOS 或 Linux 上配置命令行
+- name: Codex 插件
+  icon: codex-color
+  path: codex-ide-plugin-lucoo-relay
+  note: 在 VS Code、Cursor 或 Trae 中使用
+- name: CodeBuddy
+  icon: codebuddy-color
+  path: tencent-codebuddy-lucoonet
+  note: 添加自定义模型并选择令牌分组
+- name: Kilo Code
+  icon: kilocode
+  path: kilo-code-lucoo-relay
+  note: 在 JetBrains IDE 中安装并配置插件

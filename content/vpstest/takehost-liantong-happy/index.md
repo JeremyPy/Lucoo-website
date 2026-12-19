@@ -2,7 +2,8 @@
 title: "5欧一年无限流量？联通快乐鸡"
 date: 2026-01-30
 lastmod: 2026-01-30
-description: "1C1G / 30G NVMe / 5€ 年付"
+seoTitle: "TakeHost 德国 VPS 实测，年付 5 欧元的联通回程表现"
+description: "实测 TakeHost 法兰克福年付 5 欧元的 VPS，配置为 1 核、1 GB 内存和 30 GB NVMe。对比电信、联通与移动回程线路、国内延迟和磁盘性能，说明适合哪些轻量用途。"
 slug: "takehost-liantong-happy"
 tags: ["测评", "VPS"]
 categories: ["VPS测评"]

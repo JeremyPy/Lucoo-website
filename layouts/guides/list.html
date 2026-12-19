@@ -1,0 +1,18 @@
+{{ define "main" }}
+<article class="container guide-page">
+  {{ partial "breadcrumbs.html" . }}
+  <header class="page-heading">
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Params.intro | markdownify }}</p>
+  </header>
+  {{ partial "client-list.html" true }}
+  <section class="guide-help">
+    <div>{{ .Content }}</div>
+    <aside class="guide-services">
+      <h2>常用入口</h2>
+      <p>到中转站管理密钥，去店铺查看额度，或在 QQ 群交流配置问题。</p>
+      {{ partial "service-links.html" "guides" }}
+    </aside>
+  </section>
+</article>
+{{ end }}

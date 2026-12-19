@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN" data-appearance="{{ site.Params.defaultAppearance }}" data-auto="{{ site.Params.autoSwitchAppearance }}">
+  <head>
+    {{ partial "head.html" . }}
+  </head>
+  <body data-page="{{ .Kind }}">
+    <a href="#main-content" class="skip">跳到正文</a>
+    {{ partial "header/basic.html" . }}
+    <main id="main-content">{{ block "main" . }}{{ end }}</main>
+    {{ partial "extend-footer.html" . }}
+  </body>
+</html>

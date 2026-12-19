@@ -1,65 +1,46 @@
-<p class="text-sm text-neutral-500 dark:text-neutral-400">
-  转载说明：本站原创内容转载请注明来源与原文链接；商业转载或合作请先联系。
-</p>
-<p class="text-xs text-neutral-400 dark:text-neutral-500 mt-2 leading-relaxed">
-  <a class="underline decoration-neutral-400/40 hover:decoration-neutral-500" href="https://codex.lucoo.net/" target="_blank" rel="noopener">Codex Agent Identity</a>
-  · 无需手机号登录 Codex · 无需验证码 · 免短信 · 免接码 ·
-  Login to Codex without phone · no SMS verification · skip phone verification ·
-  <a class="underline decoration-neutral-400/40 hover:decoration-neutral-500" href="https://lucoo.net/postsinfo/chatgpt-codex-no-sms-login/">教程</a>
-</p>
-
-<div id="lucoo-qq-modal" class="lucoo-qq-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lucoo-qq-modal-title">
-  <div class="lucoo-qq-modal__backdrop" data-lucoo-qq-close></div>
-  <div class="lucoo-qq-modal__dialog" role="document">
-    <button type="button" class="lucoo-qq-modal__close" data-lucoo-qq-close aria-label="关闭 QQ 群二维码弹窗">×</button>
-    <div class="lucoo-qq-modal__header">
-      <div class="lucoo-qq-modal__eyebrow">Lucoo 社群</div>
-      <h2 id="lucoo-qq-modal-title">加入 QQ 交流群：1081378039</h2>
-      <p>扫码加入群聊，或点击下方链接直接跳转加入。</p>
+{{- $s := site.Params.services -}}
+<footer class="site-footer" data-area="footer">
+  <div class="container footer-main">
+    <div>
+      <p>© {{ now.Year }} Lucoo</p>
+      <p>转载请注明来源与原文链接，商业转载或合作请先联系。</p>
     </div>
-    <img class="lucoo-qq-modal__qrcode" src="/images/qq-lucoo-ai-group-qrcode.png" alt="Lucoo人工智能交流群 QQ 群二维码，群号 1081378039" decoding="async" fetchpriority="low">
-    <a class="lucoo-qq-modal__join" href="https://qun.qq.com/universal-share/share?ac=1&amp;authKey=VRpqFcIpP9i9O7fFVfwBHRi6WPrm%2F1FNeaPTf2SexmdKqYqE29gT4p25PB4SzuE5&amp;busi_data=eyJncm91cENvZGUiOiIxMDgxMzc4MDM5IiwidG9rZW4iOiI0ODRXcGhIaHRlbXZxbDVyeWhIeW4ydnFPUGNjakE2Y1pDamg4NFM0dE85dFd6WjJwVGppZU1DbkE3QVg2ZkRaIiwidWluIjoiMzIxNTQ3NzAzNyJ9&amp;data=VfKIL6Dq5U2fLw8IO9bj6m_AyDpR3nwEDHGtC6yccgYIfNWPBGzzzTS2vQ3Z0kq0g5fj9FjfySP1H4HFgEUC9fEbX8tZrBTO3P9AFPgfG1g&amp;svctype=5&amp;tempid=h5_group_info" target="_blank" rel="noopener noreferrer">
-      点击链接加入群聊【Lucoo人工智能交流群1️⃣】
-    </a>
-    <p class="lucoo-qq-modal__hint">如果链接打不开，可以打开 QQ 扫描上方二维码。</p>
+    <nav aria-label="页脚导航">
+      <a href="{{ "tags/" | relURL }}">全部标签</a>
+      <a href="{{ $s.telegram }}" target="_blank" rel="noopener noreferrer" data-event="telegram_click">Telegram 群 {{ partial "ui-icon.html" "external" }}</a>
+      <a href="{{ "index.xml" | relURL }}">{{ partial "ui-icon.html" "rss" }} RSS</a>
+    </nav>
   </div>
-</div>
+</footer>
+<a class="back-top" href="#top" aria-label="回到顶部" hidden>{{ partial "ui-icon.html" "up" }}</a>
 
-<script>
-  (function () {
-    var modal = document.getElementById('lucoo-qq-modal');
-    if (!modal) return;
+<dialog class="qq-dialog" id="qq-dialog" aria-labelledby="qq-title">
+  <form method="dialog"><button class="icon-button dialog-close" aria-label="关闭" autofocus>{{ partial "ui-icon.html" "close" }}</button></form>
+  <h2 id="qq-title">Lucoo AI 交流群</h2>
+  <p>聊聊 AI 工具用法，一起解决接入问题。</p>
+  <img class="qq-code" data-src="{{ $s.qqImage | relURL }}" width="955" height="938" decoding="async" alt="用 QQ 扫码加入 Lucoo 人工智能交流群，群号 {{ $s.qqNumber }}">
+  <div class="qq-number">群号 <strong>{{ $s.qqNumber }}</strong>
+    <button type="button" data-qq-copy="{{ $s.qqNumber }}">{{ partial "ui-icon.html" "copy" }}<span aria-live="polite">复制</span></button>
+  </div>
+  <a class="primary-link" href="{{ $s.qqInvite }}" target="_blank" rel="noopener noreferrer" data-event="qq_join_click">打开 QQ 加群 {{ partial "ui-icon.html" "external" }}</a>
+</dialog>
 
-    var openButtons = document.querySelectorAll('[data-lucoo-qq-open]');
-    var closeButtons = modal.querySelectorAll('[data-lucoo-qq-close]');
-    var lastActive = null;
-
-    function openModal() {
-      lastActive = document.activeElement;
-      modal.hidden = false;
-      modal.setAttribute('aria-hidden', 'false');
-      document.documentElement.classList.add('lucoo-modal-open');
-      var closeButton = modal.querySelector('.lucoo-qq-modal__close');
-      if (closeButton) closeButton.focus();
-    }
-
-    function closeModal() {
-      modal.hidden = true;
-      modal.setAttribute('aria-hidden', 'true');
-      document.documentElement.classList.remove('lucoo-modal-open');
-      if (lastActive && typeof lastActive.focus === 'function') lastActive.focus();
-    }
-
-    openButtons.forEach(function (button) {
-      button.addEventListener('click', openModal);
-    });
-
-    closeButtons.forEach(function (button) {
-      button.addEventListener('click', closeModal);
-    });
-
-    document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape' && !modal.hidden) closeModal();
-    });
-  })();
-</script>
+{{ if site.Params.enableSearch }}
+<dialog id="search-dialog" class="search-dialog" aria-label="搜索站内文章" data-index="{{ "index.json" | relURL }}">
+  <form class="search-field" method="dialog">
+    {{ partial "ui-icon.html" "search" }}
+    <input aria-label="搜索文章" id="search-input" type="search" placeholder="搜索文章、标签或工具名称" autocomplete="off" autofocus>
+    <button class="icon-button" type="button" data-search-close aria-label="关闭搜索">{{ partial "ui-icon.html" "close" }}</button>
+  </form>
+  <div class="search-body">
+    <div id="search-suggestions">
+      <p>常用接入教程</p>
+      {{ range first 5 site.Data.clients }}
+        {{ with site.GetPage (printf "/postsinfo/%s" .path) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+      {{ end }}
+    </div>
+    <p id="search-status" role="status"></p>
+    <div id="search-results"></div>
+  </div>
+</dialog>
+{{ end }}

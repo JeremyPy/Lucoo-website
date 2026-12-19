@@ -1,0 +1,54 @@
+<div class="container archive">
+  {{ partial "breadcrumbs.html" . }}
+  <header class="page-heading">
+    {{ if and (eq .Kind "term") (partial "indexable.html" .) }}
+      {{ with index (where site.Data.topics "name" .Title) 0 }}
+        <h1>{{ .title }}</h1>
+        <p>{{ .intro }}</p>
+      {{ end }}
+    {{ else }}
+      <h1>{{ .Title }}</h1>
+      {{ if eq .Kind "term" }}<p>共 {{ len .RegularPages }} 篇相关文章</p>{{ else }}<p>{{ .Description }}</p>{{ end }}
+    {{ end }}
+  </header>
+  <div class="archive-layout">
+    <aside class="archive-aside">
+      {{ if or (eq .Section "postsinfo") (eq .Kind "term") }}
+        <nav class="topics" aria-label="按话题浏览">
+          <h2>按话题浏览</h2>
+          <a href="{{ "postsinfo/" | relURL }}"{{ if eq .Section "postsinfo" }} aria-current="page"{{ end }}>全部文章</a>
+          {{ range site.Data.topics }}
+            {{ $topic := .name }}
+            {{ with site.GetPage (printf "/tags/%s" (anchorize .name)) }}
+              <a href="{{ .RelPermalink }}"{{ if eq . $ }} aria-current="page"{{ end }}>{{ $topic }} <span>{{ len .RegularPages }}</span></a>
+            {{ end }}
+          {{ end }}
+          <a href="{{ "tags/" | relURL }}">更多标签 {{ partial "ui-icon.html" "arrow" }}</a>
+        </nav>
+      {{ end }}
+      <div class="archive-links">
+        {{ with site.GetPage "/guides" }}<a href="{{ .RelPermalink }}">AI 接入指南 {{ partial "ui-icon.html" "arrow" }}</a>{{ end }}
+        {{ partial "service-links.html" "archive" }}
+      </div>
+    </aside>
+    <div class="archive-entries">
+      {{ $pager := .Paginator }}
+      {{ if $pager.Pages }}
+        <div class="archive-list">
+          {{ range $pager.Pages }}{{ partial "post-card.html" (dict "page" . "archive" true) }}{{ end }}
+        </div>
+        {{ if gt $pager.TotalPages 1 }}
+          <nav class="pagination" aria-label="文章翻页">
+            {{ with $pager.Prev }}<a href="{{ .URL }}" rel="prev">上一页</a>{{ end }}
+            {{ range $pager.Pagers }}
+              <a href="{{ .URL }}" aria-label="第 {{ .PageNumber }} 页"{{ if eq $pager.PageNumber .PageNumber }} aria-current="page"{{ end }}>{{ .PageNumber }}</a>
+            {{ end }}
+            {{ with $pager.Next }}<a href="{{ .URL }}" rel="next">下一页</a>{{ end }}
+          </nav>
+        {{ end }}
+      {{ else }}
+        <p>这里暂时没有文章。<a href="{{ site.Home.RelPermalink }}">返回首页</a></p>
+      {{ end }}
+    </div>
+  </div>
+</div>

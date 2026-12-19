@@ -1,0 +1,74 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<script>
+  (() => {
+    const root = document.documentElement;
+    const system = matchMedia('(prefers-color-scheme: dark)');
+    let preference;
+    try { preference = localStorage.getItem('appearance'); } catch {}
+    const apply = () => {
+      const dark = preference ? preference === 'dark' : root.dataset.auto === 'true' ? system.matches : root.dataset.appearance === 'dark';
+      root.classList.toggle('dark', dark);
+      document.querySelector('meta[name="theme-color"]').content = dark ? '#111a2a' : '#ffffff';
+    };
+    root.classList.add('js');
+    apply();
+    system.addEventListener?.('change', apply);
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('appearance-switcher').addEventListener('click', () => {
+        preference = root.classList.contains('dark') ? 'light' : 'dark';
+        apply();
+        try { localStorage.setItem('appearance', preference); } catch {}
+      });
+    });
+  })();
+</script>
+{{ partial "seo.html" . }}
+{{ if .IsHome }}
+  {{ $day := (resources.Get "img/flight/day.webp" | fingerprint).RelPermalink }}
+  {{ $night := (resources.Get "img/flight/night.webp" | fingerprint).RelPermalink }}
+  {{ $mobileDay := (resources.Get "img/flight/day-mobile.webp" | fingerprint).RelPermalink }}
+  {{ $mobileNight := (resources.Get "img/flight/night-mobile.webp" | fingerprint).RelPermalink }}
+  {{- /* Resolve saved theme before starting a single high-priority image request. */ -}}
+  <script>
+    (() => {
+      const mobile = matchMedia('(max-width: 720px)').matches;
+      const dark = document.documentElement.classList.contains('dark');
+      const link = document.createElement('link');
+      link.rel = 'preload';
+      link.as = 'image';
+      link.fetchPriority = 'high';
+      link.href = mobile ? (dark ? {{ $mobileNight }} : {{ $mobileDay }}) : (dark ? {{ $night }} : {{ $day }});
+      document.head.append(link);
+    })();
+  </script>
+  <style>
+    .hero { --scene: url("{{ $day }}") }
+    .dark .hero { --scene: url("{{ $night }}") }
+    @media(max-width: 720px) {
+      .hero { --scene: url("{{ $mobileDay }}") }
+      .dark .hero { --scene: url("{{ $mobileNight }}") }
+    }
+  </style>
+{{ end }}
+{{ partialCached "favicons.html" .Site }}
+{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .RelPermalink }}" title="{{ site.Title }} RSS">{{ end }}
+{{ with site.Params.verification.google }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
+{{ with site.Params.verification.bing }}<meta name="msvalidate.01" content="{{ . }}">{{ end }}
+{{ with site.Params.verification.pinterest }}<meta name="p:domain_verify" content="{{ . }}">{{ end }}
+{{ with site.Params.verification.yandex }}<meta name="yandex-verification" content="{{ . }}">{{ end }}
+<link rel="preload" href="{{ "fonts/nunito-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{- $styles := slice (resources.Get "css/custom.css") -}}
+{{- $scripts := slice (resources.Get "js/site.js") -}}
+{{- $bundle := "site" -}}
+{{- if .IsPage -}}
+  {{- $bundle = "article" -}}
+  {{- $styles = $styles | append (resources.Get "css/reading.css") (resources.Get "lib/zoom/style.css") -}}
+  {{- $scripts = $scripts | append (resources.Get "lib/zoom/zoom.min.umd.js") (resources.Get "js/reading.js") -}}
+{{- end -}}
+{{- $css := $styles | resources.Concat (printf "css/%s.bundle.css" $bundle) | minify | fingerprint site.Params.fingerprintAlgorithm -}}
+{{- $js := $scripts | resources.Concat (printf "js/%s.bundle.js" $bundle) | minify | fingerprint site.Params.fingerprintAlgorithm }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{ if hugo.IsProduction }}{{ partial "analytics/main.html" . }}{{ end }}

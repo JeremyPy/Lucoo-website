@@ -1,0 +1,28 @@
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-inner">
+    <h1 id="hero-title"><span>Lucoo</span> AI 中转站</h1>
+    <p>从 Codex 到 Claude Code，跟着图文教程接入 AI。<br>分享模型实测、工具用法和 VPS 使用经验。</p>
+    {{ partial "service-links.html" "hero" }}
+  </div>
+</section>
+
+<div class="container home-content">
+  <section class="quickstart" aria-labelledby="quick-title">
+    <div class="section-heading">
+      <h2 id="quick-title">{{ partial "ui-icon.html" "book" }}快速接入</h2>
+      {{ with site.GetPage "/guides" }}<a href="{{ .RelPermalink }}">全部指南 {{ partial "ui-icon.html" "arrow" }}</a>{{ end }}
+    </div>
+    {{ partial "client-list.html" false }}
+  </section>
+  <section aria-labelledby="recent-title">
+    <div class="section-heading">
+      <h2 id="recent-title">{{ partial "ui-icon.html" "articles" }}最新文章</h2>
+      {{ with site.GetPage "/postsinfo" }}<a href="{{ .RelPermalink }}">全部文章 {{ partial "ui-icon.html" "arrow" }}</a>{{ end }}
+    </div>
+    <div class="post-grid">
+      {{ range first site.Params.homepage.showRecentItems (where site.RegularPages.ByDate.Reverse "Section" "in" site.Params.mainSections) }}
+        {{ partial "post-card.html" (dict "page" .) }}
+      {{ end }}
+    </div>
+  </section>
+</div>

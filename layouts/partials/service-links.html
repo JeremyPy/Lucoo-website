@@ -1,0 +1,12 @@
+{{- $s := site.Params.services -}}
+<nav aria-label="Lucoo 服务入口" class="service-links" data-area="{{ . }}">
+  <a href="{{ $s.relay }}" target="_blank" rel="noopener noreferrer" data-event="relay_click">
+    {{ partial "ui-icon.html" "relay" }}<span>{{ if eq . "hero" }}<span class="action-verb">进入</span>{{ end }}中转站</span>
+  </a>
+  <a href="{{ $s.shop }}" target="_blank" rel="noopener noreferrer" data-event="shop_click">
+    {{ partial "ui-icon.html" "shop" }}<span>{{ if eq . "hero" }}<span class="action-verb">逛逛</span>{{ end }}店铺</span>
+  </a>
+  <a href="{{ $s.qqInvite }}" target="_blank" rel="noopener noreferrer" data-qq-open aria-haspopup="dialog" aria-controls="qq-dialog">
+    {{ partial "ui-icon.html" "group" }}<span>{{ if eq . "hero" }}<span class="action-verb">加入 </span>{{ end }}QQ 群</span>
+  </a>
+</nav>

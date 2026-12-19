@@ -1,0 +1,16 @@
+<div class="client-list{{ if . }} client-list-full{{ end }}" data-area="{{ if . }}guides{{ else }}quickstart{{ end }}">
+  {{- $tools := site.Data.clients -}}
+  {{- if not . }}{{ $tools = first 6 $tools }}{{ end -}}
+  {{ range $tools }}
+    {{ $client := . }}
+    {{ with site.GetPage (printf "/postsinfo/%s" .path) }}
+      <a href="{{ .RelPermalink }}" data-event="guide_click" data-client="{{ $client.name }}">
+        <img class="tool-logo tool-{{ $client.icon }}" src="{{ printf "images/tools/%s.svg" $client.icon | relURL }}" width="34" height="34" alt="">
+        <span><strong>{{ $client.name }}</strong>{{ if $ }}<small>{{ $client.note }}</small>{{ end }}</span>
+        {{ partial "ui-icon.html" "right" }}
+      </a>
+    {{ else }}
+      {{ errorf "Missing guide for %s: %s" $client.name $client.path }}
+    {{ end }}
+  {{ end }}
+</div>

@@ -1,0 +1,1 @@
+<h{{ .Level }} id="{{ .Anchor }}">{{ .Text | safeHTML }}{{ if and .Page.IsPage site.Params.article.showHeadingAnchors }}<a class="heading-link" href="#{{ .Anchor }}" aria-label="链接到{{ .PlainText }}">#</a>{{ end }}</h{{ .Level }}>

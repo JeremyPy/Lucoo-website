@@ -66,7 +66,7 @@ featureimage: "cover.png"
 | 额度购买地址 | [https://pay.ldxp.cn/shop/Lucoo](https://pay.ldxp.cn/shop/Lucoo) |
 | 充值地址 | [https://cc.lucoo.net/console/topup](https://cc.lucoo.net/console/topup) |
 
-<p class="lucoo-token-warning-block">重点：Hermes 里配置 OpenAI 兼容接口时，API Key 建议使用 Lucoo 中转站生成的 `sk-` 开头令牌。创建令牌时记得选择你实际可用的分组，不要留空。</p>
+<p class="lucoo-token-warning-block">重点：Hermes 里配置 OpenAI 兼容接口时，API Key 建议使用 Lucoo 中转站生成的 <code>sk-</code> 开头令牌。创建令牌时记得选择你实际可用的分组，不要留空。</p>
 
 ## 四、安装 Hermes Agent
 

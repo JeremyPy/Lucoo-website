@@ -1,0 +1,10 @@
+{{- $pages := slice -}}
+{{- range site.RegularPages.ByDate.Reverse -}}
+  {{- if not .Params.excludeFromSearch -}}
+    {{- $pages = $pages | append (dict "title" .Title "tags" .Params.tags "description" .Description "content" .Plain "permalink" .RelPermalink) -}}
+  {{- end -}}
+{{- end -}}
+{{- with site.GetPage "/guides" -}}
+  {{- $pages = $pages | append (dict "title" .Title "description" .Description "content" .Plain "permalink" .RelPermalink) -}}
+{{- end -}}
+{{- $pages | jsonify -}}

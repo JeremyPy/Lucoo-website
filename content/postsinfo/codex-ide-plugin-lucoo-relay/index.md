@@ -14,7 +14,7 @@ featureimage: "cover.png"
 
 这篇适合已经在用 VS Code、Cursor 或 Trae 的客户。三者的思路一样：**插件读取的是你电脑上的 Codex 配置，所以先把 `~/.codex/config.toml` 和 `~/.codex/auth.json` 配好，再打开插件。**
 
-<div style="border:2px solid #ef4444;background:#fff1f2;color:#991b1b;padding:14px 16px;border-radius:12px;font-size:18px;font-weight:700;line-height:1.7;margin:18px 0;">
+<div class="lucoo-token-warning-block">
 重点：插件里不要填兑换码。兑换码只用于 Lucoo 后台兑换余额；插件实际调用时需要 <code>sk-</code> 开头 API Key。</div>
 
 ![IDE 插件接入 Lucoo 流程示意图](ide-config-flow.png)

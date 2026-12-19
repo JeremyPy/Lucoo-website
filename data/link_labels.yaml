@@ -1,0 +1,30 @@
+# 仅当文章以完整网址作链接文字时使用。代码块和自定义锚文本保持原样。
+lucoo.net: Lucoo 教程首页
+lucoo.net/postsinfo/cockpit-local-reverse-proxy: Cockpit 本地反代教程
+api.lucoo.net: Lucoo 中转站（api.lucoo.net）
+cc.lucoo.net: Lucoo 中转站（cc.lucoo.net）
+apicc.lucoo.net: Lucoo 海外入口（apicc.lucoo.net）
+api.lucoo.net/console/topup: Lucoo 额度充值
+cc.lucoo.net/console/topup: Lucoo 钱包充值
+pay.ldxp.cn/shop/Lucoo: 查看 Lucoo 商品
+developers.openai.com/codex/cli: OpenAI 命令行使用指南
+developers.openai.com/codex/app: OpenAI 桌面版使用指南
+developers.openai.com/codex/config-basic: 基础设置与配置文件
+developers.openai.com/codex/config-reference: 配置字段与可选值
+code.claude.com/docs/zh-CN/desktop: Claude Code 桌面版文档
+github.com/farion1231/cc-switch/releases: CC Switch 版本下载
+github.com/CherryHQ/cherry-studio-app/releases: Cherry Studio 版本下载
+github.com/CherryHQ/cherry-studio: Cherry Studio 源码仓库
+www.cherry-ai.com: Cherry Studio 下载页
+opencode.ai/docs/config: OpenCode 配置文件文档
+opencode.ai/docs/providers: OpenCode 模型供应商文档
+opencode.ai/docs/cli: OpenCode 命令行参考
+docs.openclaw.ai/install: 下载与安装步骤
+docs.openclaw.ai/start/getting-started: 首次启动与使用
+www.codebuddy.cn/cli: CodeBuddy CLI 下载页
+plugins.jetbrains.com/plugin/28350-kilo-code: JetBrains 插件市场的 Kilo Code
+kilo.ai: Kilo Code 产品主页
+kilo.ai/docs/code-with-ai/platforms/jetbrains: Kilo Code 的 JetBrains 配置说明
+hermes-agent.nousresearch.com/docs/zh-Hans/getting-started/installation: Hermes Agent 中文安装文档
+github.com/NousResearch/hermes-agent: Hermes Agent 源码仓库
+open.feishu.cn: 飞书开放平台

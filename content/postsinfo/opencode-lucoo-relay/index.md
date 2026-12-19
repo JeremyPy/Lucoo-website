@@ -14,7 +14,7 @@ featureimage: "cover.png"
 
 OpenCode 也可以接入 Lucoo。它和 Codex 的区别是：OpenCode 主要读自己的配置文件 `~/.config/opencode/opencode.json`，API Key 可以通过 `opencode auth login` 写入，也可以手动写入认证文件。
 
-<div style="border:2px solid #ef4444;background:#fff1f2;color:#991b1b;padding:14px 16px;border-radius:12px;font-size:18px;font-weight:700;line-height:1.7;margin:18px 0;">
+<div class="lucoo-token-warning-block">
 重点：OpenCode 的 Base URL 填 <code>https://cc.lucoo.net/v1</code>。不要把 Lucoo 兑换码填进去，必须填 <code>sk-</code> 开头 API Key。</div>
 
 ![OpenCode Lucoo Provider 配置示意图](opencode-provider-config.png)

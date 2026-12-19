@@ -101,7 +101,7 @@ featureimage: "cover.png"
 | 请求地址 | 国内默认填 <span class="lucoo-red-url">https://api.lucoo.net</span> |
 | 海外代理地址 | 如果默认地址不稳定，可改填 <span class="lucoo-red-url">https://apicc.lucoo.net</span> |
 
-<p class="lucoo-token-warning-block">Claude Code 桌面端这里填写的是兼容 Claude API 的服务端地址，通常不要在末尾加 `/v1`。`/v1` 是 Codex、Cherry Studio、CodeBuddy 这类 OpenAI 兼容配置里常用的地址写法。</p>
+<p class="lucoo-token-warning-block">Claude Code 桌面端这里填写的是兼容 Claude API 的服务端地址，通常不要在末尾加 <code>/v1</code>。<code>/v1</code> 是 Codex、Cherry Studio、CodeBuddy 这类 OpenAI 兼容配置里常用的地址写法。</p>
 
 ![填写 Lucoo 供应商信息](image-3.png)
 

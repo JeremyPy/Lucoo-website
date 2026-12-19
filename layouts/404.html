@@ -1,0 +1,11 @@
+{{ define "main" }}
+  <section class="container not-found">
+    <img src="{{ "favicon.svg" | relURL }}" alt="" width="92" height="92">
+    <h1>找不到这个页面</h1>
+    <p>链接可能已经变更，试试搜索文章标题或工具名称。</p>
+    <div>
+      {{ if site.Params.enableSearch }}<button type="button" class="primary-link js-only" data-search-open>{{ partial "ui-icon.html" "search" }}搜索文章</button>{{ end }}
+      <a href="{{ site.Home.RelPermalink }}">返回首页 {{ partial "ui-icon.html" "arrow" }}</a>
+    </div>
+  </section>
+{{ end }}
